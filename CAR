@@ -1,0 +1,13 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Changes to be committed:
+#	modified:   app/page.tsx
+#	new file:   enhanced.html
+#	new file:   index.html
+#	new file:   professional.html
+#	new file:   run_frontend.sh
+#	new file:   server.js
+#
